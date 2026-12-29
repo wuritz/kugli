@@ -7,7 +7,7 @@ class Interpreter implements Expr.Visitor<Object> {
             Object value = evaluate(expression);
             System.out.println(stringify(value));
         } catch (RuntimeError e) {
-            Kugli.runtimeError(error);
+            Kugli.runtimeError(e);
         }
     }
 
